@@ -86,3 +86,9 @@ This project was developed to practice programming fundamentals, data organizati
 
 Language: Pascal
 Project Type: Educational / Academic Management System
+
+## Author
+
+Created and developed by **[Your Name]**.
+
+Computer Science Student | ESI-SBA, Algeria.
