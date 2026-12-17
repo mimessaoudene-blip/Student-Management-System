@@ -89,6 +89,6 @@ Project Type: Educational / Academic Management System
 
 ## Author
 
-Created and developed by **[Your Name]**.
+Created and developed by **Mohamed Imessaoudene**.
 
 Computer Science Student | ESI-SBA, Algeria.
