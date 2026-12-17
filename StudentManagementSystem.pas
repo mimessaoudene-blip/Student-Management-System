@@ -444,7 +444,7 @@ begin
   if SaveAll then
   WriteLn('Student updated successfully.')
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Student update failed to save.');
   end;
 
 procedure DeleteStudent;
@@ -466,9 +466,9 @@ begin
 
   RemoveStudentAt(I);
   if SaveAll then
-  WriteLn('Student and related grades deleted successfully..')
+  WriteLn('Student and related grades deleted successfully.');
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Student deletion failed to save.');
 end;
 
 procedure StudentMenu;
@@ -578,7 +578,7 @@ begin
   if SaveAll then
   WriteLn('Subject updated successfully.')
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Subject update failed to save.');
 end;
 
 procedure DeleteSubject;
@@ -602,7 +602,7 @@ begin
   if SaveAll then
   WriteLn('Subject and related grades deleted successfully..')
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Subject deletion failed to save.');
 end;
 
 procedure SubjectMenu;
@@ -745,7 +745,7 @@ begin
   if SaveAll then
   WriteLn('Grade updated successfully.')
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Grade update failed to save.');
 end;
 
 procedure DeleteGrade;
@@ -769,7 +769,7 @@ begin
   if SaveAll then
   WriteLn('Grade deleted successfully.')
   else
-  WriteLn('Student added, but saving failed.');
+  WriteLn('Grade deletion failed to save.');
 end;
 
 procedure GradeMenu;
